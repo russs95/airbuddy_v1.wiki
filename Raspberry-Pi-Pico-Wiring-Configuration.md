@@ -25,3 +25,11 @@
 | ⬛ **18** GND                                                 | ⬛ **23** GND                                                 |
 | ⬜ **19** GP14                                               | 🟦 **22** GP17                                                |
 | 🟦 **20** GP15 → Push Button                                | 🟦 **21** GP16                                                |
+
+
+**Notes:**
+- All I²C devices share **GP0 (SDA)** and **GP1 (SCL)**
+- All peripherals are powered from **3V3(OUT)** (not VBUS)
+- All GND pins are common
+- Push button uses **internal pull-up** on GP15
+
